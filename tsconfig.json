@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext", "target": "ES2023", "strict": true,
+    "noEmit": true, "skipLibCheck": true, "types": ["node"]
+  },
+  "include": ["src", "test", "ui", "orderflow"]
+}
